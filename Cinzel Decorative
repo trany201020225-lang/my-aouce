@@ -1,0 +1,11 @@
+Giữ nguyên toàn bộ bố cục và chức năng của Thư viện lưu trữ nhân vật Roleplay (Bot Portal) như ảnh giao diện mẫu (Header có nút Gửi Gắm, các tab Sảnh Chính / Vòng Tay Của Tôi / Sổ Tay, Hòm Thư Đêm, thanh tìm kiếm + bộ lọc tag, khung Thông Báo, Thanh Âm Của Ngày, danh sách thẻ nhân vật có nút Xem chi tiết + lấy link bot + thả tim, chế độ Admin thêm/sửa/xóa bot).
+​Thiết kế toàn bộ giao diện theo chủ đề Gothic / Dark Sketch / Y2K Glitch giống ảnh tham chiếu (nền đen tuyền #050505, thẻ xám tro #111111, trắng khói #e5e5e5, họa tiết hoa văn ren & thánh giá Gothic mờ ảo ở góc khung, phủ lớp nhiễu hạt phim cổ film grain chuyển động nhẹ).
+​Typography & Chuyển động (Animations):
+​Font Gothic / Blackletter (UnifrakturMaguntia hoặc Cinzel Decorative) cho tiêu đề trang [Tên trang của bạn], font Serif cổ điển in nghiêng (Cormorant Garamond) cho tên nhân vật và trích dẫn.
+​Hiệu ứng Glitch nhẹ khi di chuột vào tiêu đề/tên nhân vật; hiệu ứng hạt tro trắng & sương mờ trôi lơ lửng ở nền (Canvas particles); các thẻ nhân vật hiện dần (fade-up) khi cuộn và ảnh đại diện phóng to nhẹ (scale 1.03) khi di chuột; hiệu ứng gõ chữ (Typewriter) cho câu trích dẫn mỗi khi bấm Đổi Lại.
+​Trình Chọn & Phát Nhạc (Gothic Music Player):
+​Đặt một thanh phát nhạc nổi gọn gàng ở đáy màn hình (cạnh nút Trở Về Khởi Điểm) và nút bật/tắt nhanh ở thanh công cụ phía trên.
+​Giao diện trình phát nhạc: Hiển thị tên bài đang phát chạy chữ (marquee), sóng âm thanh chuyển động (equalizer bars) khi đang phát, các nút điều khiển: Bài trước, Phát/Tạm dừng, Bài tiếp theo, Thanh tua thời gian, Thanh chỉnh âm lượng, Chế độ lặp lại (Loop), và nút Danh sách nhạc (Playlist) để mở bảng chọn bài.
+​Bảng chọn nhạc & Thêm nhạc tùy chỉnh:
+​1. Tạo sẵn danh sách 4 bản nhạc không lời mang phong cách u ám, ma mị (ví dụ: Midnight Nocturne, Rain on Cathedral, Fading Memories, Silent Asylum) sử dụng Web Audio API tạo giai điệu ambient/piano trầm buồn tự động phát được ngay mà không bao giờ bị lỗi link.
+​2. Có nút "+ Thêm nhạc của bạn" cho phép người dùng hoặc Admin tải trực tiếp file .mp3 từ thiết bị lên hoặc dán URL file âm thanh để thêm vào playlist và nghe ngay lập tức.
